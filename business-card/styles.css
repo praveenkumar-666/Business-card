@@ -1,0 +1,36 @@
+body{
+    margin: 20px;
+    text-align: center;
+    font-family :Verdana, Geneva, Tahoma, sans-serif ;
+}
+.profile-pic{
+    width :150px;
+}
+.card{
+    
+    padding : 20px;
+    display: flex;
+    justify-content: space-around;
+    width : 500px;
+    background : #0c1217;
+    color : #ba93ed;
+    border-bottom : 6px solid #ba93ed;
+    margin : 0 auto;
+    box-shadow : 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius : 10px;
+    transition : transform 0.3s ease;
+    
+    
+}
+.card:hover{
+    transform : scale(1.05);
+    
+}
+.card:animate{
+    animation-name : fadeIn;
+    animation-duration : 1s;
+}
+
+
+
+
